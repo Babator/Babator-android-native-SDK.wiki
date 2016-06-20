@@ -20,7 +20,7 @@ mBabatorViewController = BabatorViewController.init(API_KEY);
                 //video selected on list
             }
         });
-        mBabatorViewController.setPlayer(mPlayer);```
-
+        mBabatorViewController.setPlayer(mPlayer);
+```
 
 [See Basic Demo](https://github.com/Babator/android-demo-app)
