@@ -22,10 +22,5 @@ mBabatorViewController = BabatorViewController.init(API_KEY);
         });
         mBabatorViewController.setPlayer(mPlayer);```
 
-### Listen to Delegate Methods
-
-```
-
-```
 
 [See Basic Demo](https://github.com/Babator/android-demo-app)
