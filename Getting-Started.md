@@ -6,10 +6,10 @@ Getting Started
 **Babator SDK** can be added to any project (big or small) in a matter of minutes (maybe even seconds if you're super speedy).
 
 ##Overview
-This SDK wraps the Evernote Cloud API and provides OAuth authentication functionality. The SDK is provided as an Android Library project that can be included in your application with Gradle.
+This SDK wraps Babator Cloud API. The SDK is provided as an Android Library project that can be included in your application with Gradle.
 
 ##Prerequisites
-In order to use this SDK, you need to obtain an API key.
+In order to use this SDK, you need to obtain an API key from Babator.
 
 ##Download
 Add the library as a dependency in your build.gradle file.
@@ -19,7 +19,7 @@ dependencies {
 }
 ```
 ##Demo App
-The demo application 'BabatorAndroidDemoApp' demonstrates how to use the Babator SDK for Android.
+The demo application 'Babator Android Demo App' demonstrates how to use the Babator SDK for Android.
 The demo code provides an activity with a VideoView. Babator recommendations will be displayed on top of this player.
 
 (https://github.com/Babator/android-demo-app)
