@@ -15,7 +15,6 @@ Babator babator = new Babator(this);
 babator.setRecommendationsSize(10);
 babator.setPlayer(mPlayer);
 
-
 BabatorViewHandler babatorViewHandler = new BabatorViewHandler(this, babator);
 babatorViewHandler.initialize("YOUR_API_KEY");
 babatorViewHandler.setListener(new BabatorViewHandler.BababtorViewHandlerListener() {
