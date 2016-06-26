@@ -13,11 +13,11 @@ import com.babator.babatorui.babatorcore.BBVideoParams;<br />
 BabatorViewHandler babatorViewHandler = new BabatorViewHandler(this, mPlayer);
 babatorViewHandler.initialize(API_KEY);
 babatorViewHandler.setListener(new BabatorViewHandler.BababtorViewHandlerListener() {
-@Override
-public void onVideoSelected(BabatorViewHandler handler, BBVideoParams videoParams) {
-Uri video = Uri.parse(videoParams.getVideoId());
-mPlayer.setVideoURI(video);
-}
+    @Override
+    public void onVideoSelected(BabatorViewHandler handler, BBVideoParams videoParams) {
+        Uri video = Uri.parse(videoParams.getVideoId());
+        mPlayer.setVideoURI(video);
+    }
 });
 
 ```
