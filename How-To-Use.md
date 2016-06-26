@@ -4,23 +4,32 @@
 Using Babator SDK
 =====
 
+### Imports
+import com.babator.babatorui.BabatorViewHandler;
+import com.babator.babatorui.babatorcore.BBVideoParams;
+import com.babator.babatorui.babatorcore.Babator;
 
 ### Add property declaration
 
 ```
 private BabatorViewController mBabatorViewController;
 ```
-###Create BabatorViewController instance:
+###Create BabatorViewHandler instance:
 ```
-mBabatorViewController = BabatorViewController.init(API_KEY);
-        mBabatorViewController.setRecommendationSize(10);
-        mBabatorViewController.setBabatorViewConrollerListener(new BabatorViewController.BabatorViewControllerListener() {
+Babator babator = new Babator(this);
+        babator.setRecommendationsSize(10);
+        babator.setPlayer(mPlayer);
+
+
+        BabatorViewHandler babatorViewHandler = new BabatorViewHandler(this, babator);
+        babatorViewHandler.initialize("YOUR_API_KEY");
+        babatorViewHandler.setListener(new BabatorViewHandler.BababtorViewHandlerListener() {
             @Override
-            public void onVideoSelected(BabatorViewController controller, BBVideoParams videoParams) {
-                //video selected on list
+            public void onVideoSelected(BabatorViewHandler handler, BBVideoParams videoParams) {
+                Uri video = Uri.parse(videoParams.getVideoId());
+                mPlayer.setVideoURI(video);
             }
         });
-        mBabatorViewController.setPlayer(mPlayer);
 ```
 
 [See Basic Demo](https://github.com/Babator/android-demo-app)
