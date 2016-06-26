@@ -5,9 +5,9 @@ Using Babator SDK
 =====
 
 ### Imports
-import com.babator.babatorui.BabatorViewHandler;
-import com.babator.babatorui.babatorcore.BBVideoParams;
-import com.babator.babatorui.babatorcore.Babator;
+import com.babator.babatorui.BabatorViewHandler;<br />
+import com.babator.babatorui.babatorcore.BBVideoParams;<br />
+import com.babator.babatorui.babatorcore.Babator;<br />
 
 ###Create BabatorViewHandler instance:
 ```
