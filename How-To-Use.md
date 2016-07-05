@@ -22,4 +22,15 @@ babatorViewHandler.setListener(new BabatorViewHandler.BababtorViewHandlerListene
 
 ```
 
+###Release BabatorViewHandler instance:
+```
+@Override
+public void onBackPressed() {
+super.onBackPressed();
+if(babatorViewHandler != null){
+babatorViewHandler.dispose();
+}
+}
+```
+
 [See Basic Demo](https://github.com/Babator/android-demo-app)
