@@ -13,7 +13,7 @@ import com.babator.babatorui.babatorcore.BBVideoParams;<br />
 private BabatorViewHandler mBabatorViewHandler;
 ```
 
-###Create BabatorViewHandler instance:
+###Instantiate BabatorViewHandler object:
 Use your API_KEY
 ```
 mBabatorViewHandler = new BabatorViewHandler(this, mPlayer);
