@@ -8,12 +8,17 @@ Using Babator SDK
 import com.babator.babatorui.BabatorViewHandler;<br />
 import com.babator.babatorui.babatorcore.BBVideoParams;<br />
 
+###Create BabatorViewHandler class member:
+```
+private BabatorViewHandler mBabatorViewHandler;
+```
+
 ###Create BabatorViewHandler instance:
 Use your API_KEY
 ```
-BabatorViewHandler babatorViewHandler = new BabatorViewHandler(this, mPlayer);
-babatorViewHandler.initialize(YOUR_API_KEY);
-babatorViewHandler.setListener(new BabatorViewHandler.BababtorViewHandlerListener() {
+mBabatorViewHandler = new BabatorViewHandler(this, mPlayer);
+mBabatorViewHandler.initialize(YOUR_API_KEY);
+mBabatorViewHandler.setListener(new BabatorViewHandler.BababtorViewHandlerListener() {
     @Override
     public void onVideoSelected(BabatorViewHandler handler, BBVideoParams videoParams) {
         Uri video = Uri.parse(videoParams.getVideoId());
@@ -28,8 +33,8 @@ babatorViewHandler.setListener(new BabatorViewHandler.BababtorViewHandlerListene
 @Override
 public void onBackPressed() {
     super.onBackPressed();
-    if(babatorViewHandler != null){
-        babatorViewHandler.dispose();
+    if(mBabatorViewHandler != null){
+        mBabatorViewHandler.dispose();
     }
 }
 ```
