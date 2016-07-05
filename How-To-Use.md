@@ -9,9 +9,10 @@ import com.babator.babatorui.BabatorViewHandler;<br />
 import com.babator.babatorui.babatorcore.BBVideoParams;<br />
 
 ###Create BabatorViewHandler instance:
+Use your API_KEY
 ```
 BabatorViewHandler babatorViewHandler = new BabatorViewHandler(this, mPlayer);
-babatorViewHandler.initialize(API_KEY);
+babatorViewHandler.initialize(YOUR_API_KEY);
 babatorViewHandler.setListener(new BabatorViewHandler.BababtorViewHandlerListener() {
     @Override
     public void onVideoSelected(BabatorViewHandler handler, BBVideoParams videoParams) {
