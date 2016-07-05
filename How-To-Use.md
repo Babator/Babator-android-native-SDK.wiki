@@ -26,10 +26,10 @@ babatorViewHandler.setListener(new BabatorViewHandler.BababtorViewHandlerListene
 ```
 @Override
 public void onBackPressed() {
-super.onBackPressed();
-if(babatorViewHandler != null){
-babatorViewHandler.dispose();
-}
+    super.onBackPressed();
+    if(babatorViewHandler != null){
+        babatorViewHandler.dispose();
+    }
 }
 ```
 
