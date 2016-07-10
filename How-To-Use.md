@@ -16,7 +16,7 @@ private BabatorViewHandler mBabatorViewHandler;
 ###Instantiate BabatorViewHandler object:
 Use your API_KEY
 ```
-mBabatorViewHandler = new BabatorViewHandler(this, mPlayer);
+mBabatorViewHandler = new BabatorViewHandler(this, mPlayer, this.getClass());
 mBabatorViewHandler.initialize(YOUR_API_KEY);
 mBabatorViewHandler.setListener(new BabatorViewHandler.BababtorViewHandlerListener() {
     @Override
