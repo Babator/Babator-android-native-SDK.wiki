@@ -23,7 +23,7 @@ In order to use this SDK, you need to obtain an API key from Babator.
 Add the library as a dependency in your build.gradle file.
 ```
 dependencies {
-    compile 'com.babator.babatorui:babatorui:0.0.1'
+    compile 'com.babator.babatorui:babatorui:0.0.2'
 }
 ```
 ##Demo App
