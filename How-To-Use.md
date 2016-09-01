@@ -17,14 +17,14 @@ private BabatorViewHandler mBabatorViewHandler;
 Use your API_KEY
 ```
 mBabatorViewHandler = new BabatorViewHandler(this, mPlayer, this.getClass());
-mBabatorViewHandler.initialize(YOUR_API_KEY);
-mBabatorViewHandler.setListener(new BabatorViewHandler.BababtorViewHandlerListener() {
-    @Override
-    public void onVideoSelected(BabatorViewHandler handler, BBVideoParams videoParams) {
-        Uri video = Uri.parse(videoParams.getVideoId());
-        mPlayer.setVideoURI(video);
-    }
-});
+        mBabatorViewHandler.initialize(YOUR_API_KEY);
+        mBabatorViewHandler.setListener(new BabatorViewHandler.Listener() {
+            @Override
+            public void onVideoSelected(BabatorViewHandler handler, BBVideoParams videoParams) {
+                Uri video = Uri.parse(videoParams.getVideoId());
+                mPlayer.setVideoURI(video);
+            }
+        });
 
 ```
 
@@ -37,6 +37,14 @@ public void onBackPressed() {
         mBabatorViewHandler.dispose();
     }
 }
+
+@Override
+    protected void onPause() {
+        super.onPause();
+        if(mBabatorViewHandler != null){
+            mBabatorViewHandler.dispose();
+        }
+    }
 ```
 
 [See Basic Demo](https://github.com/Babator/android-demo-app)
