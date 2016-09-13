@@ -17,7 +17,6 @@ In order to use this SDK, you need to obtain an API key from Babator.
 * Layout dismiss:
   * android standard 'Back' button
   * Layout swipe left/write
-  * 'X' button (Top right of layout)
 
 ##Download
 Add the library as a dependency in your build.gradle file.
