@@ -8,10 +8,30 @@ Using Babator SDK with Ads manager
 import com.babator.babatorui.babatorcore.interfaces.BBAdsHandler;<br />
 
 
-###Notify Babator on ads. events:
+###Create and set a BBAdsHandler mListener:
 ```
-private BabatorViewHandler mBabatorViewHandler;
+private BBAdsHandler mListener;
 ```
+
+
+###Notify Babator on ads events:
+```
+@Override
+    public void onAdEvent(AdEvent adEvent) {
+        switch (adEvent.getType()) {
+            case STARTED:
+                mListener.onAdEventChanged(BBAdsHandler.AdEvent.started);
+                break;
+            case COMPLETED:
+                mListener.onAdEventChanged(BBAdsHandler.AdEvent.ended);
+                break;
+            default:
+                break;
+        }
+    }
+```
+
+
 
 
 [See Basic Demo](https://github.com/Babator/android-demo-app)
