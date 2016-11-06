@@ -40,6 +40,12 @@ mBBAdsHandler = mBabatorViewHandler.getBabator();
 BabatorViewHandler object notifies you once a new content video is about to be played.
 If you want to play an ad...
 ```
-TBD
+mBabatorViewHandler.getBabator().setOnBabatorAds(new OnBabatorAds() {
+            @Override
+            public boolean shouldLoadAd(String recommendationUrl) {
+                loadAds(recommendationUrl);
+                return true;
+            }
+        });
 ```
 [See Basic Demo](https://github.com/Babator/android-demo-app)
