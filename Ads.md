@@ -8,6 +8,7 @@ Babator can incorporate with your ads manager.
 To do so, simply send your ads manager events to a BBAdsHandler object
 
 ### Imports
+import com.babator.babatorui.babatorcore.interfaces.BBAdsHandler;<br />
 import com.babator.babatorui.BabatorViewHandler;<br />
 import com.babator.babatorui.babatorcore.BBVideoParams;<br />
 import com.babator.babatorui.babatorcore.interfaces.OnBabatorAds;<br />
