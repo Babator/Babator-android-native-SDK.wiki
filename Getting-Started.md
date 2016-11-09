@@ -13,10 +13,13 @@ In order to use this SDK, you need to obtain an API key from Babator.
 
 ##Features
 * Fully implemented interface to Babator REST api
+* VideoView support
+* ExoPlayer support
+* Auto play of next recommendation
+* Full screen & inline support
+* Ads. support
 * Device orientation support
-* Layout dismiss:
-  * android standard 'Back' button
-  * Layout swipe left/write
+* Layout dismiss (android standard 'Back' button & Layout swipe left/write)
 
 ##Download
 Add the library as a dependency in your build.gradle file.
@@ -27,7 +30,8 @@ dependencies {
 ```
 ##Demo App
 The demo application 'Babator Android Demo App' demonstrates how to use the Babator SDK for Android.
-The demo code provides an activity with a VideoView. Babator recommendations will be displayed on top of this player.
+The demo code provides activities with a VideoView & SimpleExoPlayer.
+Babator recommendations will play automatically once video content ends or displayed on top of this player while pausing current video.
 
 (https://github.com/Babator/android-demo-app)
 
