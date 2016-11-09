@@ -14,7 +14,7 @@ private BabatorViewHandler mBabatorViewHandler;
 ```
 
 ###Instantiate BabatorViewHandler object:
-Use your API_KEY
+Use your API_KEY<br />
 mPlayer passed to BabatorViewHandler can be a VideoView or a SimpleExoPlayer object
 ```
 mBabatorViewHandler = new BabatorViewHandler(this, mPlayer, this.getClass(), initialUri);
