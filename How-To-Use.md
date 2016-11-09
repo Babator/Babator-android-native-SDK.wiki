@@ -15,14 +15,14 @@ private BabatorViewHandler mBabatorViewHandler;
 
 ###Instantiate BabatorViewHandler object:
 Use your API_KEY
+mPlayer passed to BabatorViewHandler can be a VideoView or a SimpleExoPlayer object
 ```
-mBabatorViewHandler = new BabatorViewHandler(this, mPlayer, this.getClass());
+mBabatorViewHandler = new BabatorViewHandler(this, mPlayer, this.getClass(), initialUri);
         mBabatorViewHandler.initialize(YOUR_API_KEY);
         mBabatorViewHandler.setListener(new BabatorViewHandler.Listener() {
             @Override
             public void onVideoSelected(BabatorViewHandler handler, BBVideoParams videoParams) {
-                Uri video = Uri.parse(videoParams.getVideoId());
-                mPlayer.setVideoURI(video);
+
             }
         });
 
