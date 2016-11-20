@@ -15,6 +15,7 @@ In order to use this SDK, you need to obtain an API key from Babator.
 * Fully implemented interface to Babator REST api
 * VideoView support
 * ExoPlayer support
+* JWPlayer support
 * Auto play of next recommendation
 * Full screen & inline support
 * Ads. support
