@@ -18,13 +18,13 @@ Use your API_KEY<br />
 mPlayer passed to BabatorViewHandler can be a VideoView, SimpleExoPlayerView or a JWPlayerView object
 ```
 mBabatorViewHandler = new BabatorViewHandler(this, mPlayer, this.getClass(), initialUri);
-        mBabatorViewHandler.initialize(YOUR_API_KEY);
-        mBabatorViewHandler.setListener(new BabatorViewHandler.Listener() {
-            @Override
-            public void onVideoSelected(BabatorViewHandler handler, BBVideoParams videoParams) {
+mBabatorViewHandler.initialize(YOUR_API_KEY);
+mBabatorViewHandler.setListener(new BabatorViewHandler.Listener() {
+    @Override
+    public void onVideoSelected(BabatorViewHandler handler, BBVideoParams videoParams) {
 
-            }
-        });
+    }
+});
 
 ```
 If you're using MediaPlayer (android.media.MediaPlayer), BabatorViewHandler object should be instantiated this way, where:
@@ -34,10 +34,10 @@ If you're using MediaPlayer (android.media.MediaPlayer), BabatorViewHandler obje
 mBabatorViewHandler = new BabatorViewHandler(this, mMediaPlayer, mSurfaceView, this.getClass(), initialUri) ;
 mBabatorViewHandler.initialize(mCustomer.mApiKey);
 mBabatorViewHandler.setListener(new BabatorViewHandler.Listener() {
-@Override
-public void onVideoSelected(BabatorViewHandler handler, BBVideoParams videoParams) {
+    @Override
+    public void onVideoSelected(BabatorViewHandler handler, BBVideoParams videoParams) {
 
-}
+    }
 });
 
 ```
