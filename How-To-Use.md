@@ -32,6 +32,13 @@ If you're using MediaPlayer (android.media.MediaPlayer), BabatorViewHandler obje
 * mSurfaceView is the view on which you want the recommendations layout to be displayed
 ```
 mBabatorViewHandler = new BabatorViewHandler(this, mMediaPlayer, mSurfaceView, this.getClass(), initialUri) ;
+mBabatorViewHandler.initialize(mCustomer.mApiKey);
+mBabatorViewHandler.setListener(new BabatorViewHandler.Listener() {
+@Override
+public void onVideoSelected(BabatorViewHandler handler, BBVideoParams videoParams) {
+
+}
+});
 
 ```
 
