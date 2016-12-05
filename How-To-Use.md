@@ -27,6 +27,13 @@ mBabatorViewHandler = new BabatorViewHandler(this, mPlayer, this.getClass(), ini
         });
 
 ```
+If you're using MediaPlayer (android.media.MediaPlayer), BabatorViewHandler object should be instantiated this way, where:
+* mMediaPlayer is your instance of MediaPlayer
+* mSurfaceView is the view on which you want the recommendations layout to be displayed
+```
+mBabatorViewHandler = new BabatorViewHandler(this, mMediaPlayer, mSurfaceView, this.getClass(), initialUri) ;
+
+```
 
 ###Release BabatorViewHandler instance:
 ```
