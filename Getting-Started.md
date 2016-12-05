@@ -16,7 +16,7 @@ In order to use this SDK, you need to obtain an API key from Babator.
 * VideoView support
 * ExoPlayer support
 * JWPlayer support
-* MediaPlayer(android.media.MediaPlayer)
+* MediaPlayer (android.media.MediaPlayer)
 * Auto play of next recommendation
 * Full screen & inline support
 * Ads. support
