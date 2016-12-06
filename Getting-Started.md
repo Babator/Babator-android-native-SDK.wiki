@@ -32,8 +32,8 @@ dependencies {
 ```
 ##Demo App
 The demo application 'Babator Android Demo App' demonstrates how to use the Babator SDK for Android.
-The demo code provides activities with a VideoView & SimpleExoPlayer.
-Babator recommendations will play automatically once video content ends or displayed on top of this player while pausing current video.
+The demo code provides activities with a VideoView, SimpleExoPlayer, JWPlayer and android MediaPlayer.
+Babator recommendations will play automatically once video content ends or displayed on top of the player while pausing current video.
 
 (https://github.com/Babator/android-demo-app)
 
