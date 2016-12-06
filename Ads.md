@@ -21,7 +21,7 @@ private BBAdsHandler mBBAdsHandler;
 ```
 ###Set a BBAdsHandler listener:
 ```
-mBBAdsHandler = mBabatorViewHandler.getBabator();
+mListener = mBabatorViewHandler.getBabator();
 ```
 ###Notify Babator on ads events:
 ```
