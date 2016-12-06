@@ -17,7 +17,7 @@ import com.babator.babatorui.babatorcore.interfaces.OnBabatorAds;<br />
 
 ###Create BBAdsHandler listener:
 ```
-private BBAdsHandler mBBAdsHandler;
+private BBAdsHandler mListener;
 ```
 ###Set a BBAdsHandler listener:
 ```
