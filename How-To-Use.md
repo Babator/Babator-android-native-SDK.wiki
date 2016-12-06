@@ -7,8 +7,9 @@ Using Babator SDK
 ### Imports
 import com.babator.babatorui.BabatorViewHandler;<br />
 import com.babator.babatorui.babatorcore.BBVideoParams;<br />
+import com.babator.babatorui.babatorcore.interfaces.OnBabatorAds;<br />
 
-###Create BabatorViewHandler class member:
+###Create BabatorViewHandler class members:
 ```
 private BabatorViewHandler mBabatorViewHandler;
 ```
@@ -32,7 +33,7 @@ If you're using MediaPlayer (android.media.MediaPlayer), BabatorViewHandler obje
 * mSurfaceView is the view on which you want the recommendations layout to be displayed
 ```
 mBabatorViewHandler = new BabatorViewHandler(this, mMediaPlayer, mSurfaceView, this.getClass(), initialUri) ;
-mBabatorViewHandler.initialize(mCustomer.mApiKey);
+mBabatorViewHandler.initialize(YOUR_API_KEY);
 mBabatorViewHandler.setListener(new BabatorViewHandler.Listener() {
     @Override
     public void onVideoSelected(BabatorViewHandler handler, BBVideoParams videoParams) {
