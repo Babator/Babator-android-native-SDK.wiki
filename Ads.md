@@ -28,11 +28,23 @@ mBBAdsHandler = mBabatorViewHandler.getBabator();
 @Override
     public void onAdEvent(AdEvent adEvent) {
         switch (adEvent.getType()) {
+          case LOADED:
+                mListener.onAdEventChanged(BBAdsHandler.AdEvent.loaded, mPlayerHandler.getAdUrl());
+                mAdsManager.start();
+                break;
             case STARTED:
-                mBBAdsHandler.onAdEventChanged(BBAdsHandler.AdEvent.started);
+                mListener.onAdEventChanged(BBAdsHandler.AdEvent.started, mPlayerHandler.getAdUrl());
+                break;
+                case ALL_ADS_COMPLETED:
+                if (mPlayerHandler != null) {
+                    mPlayerHandler.dismissAdHandling();
+                }
                 break;
             case COMPLETED:
-                mBBAdsHandler.onAdEventChanged(BBAdsHandler.AdEvent.ended);
+                mListener.onAdEventChanged(BBAdsHandler.AdEvent.ended, mPlayerHandler.getAdUrl());
+                break;
+            case SKIPPED:
+                mListener.onAdEventChanged(BBAdsHandler.AdEvent.skipped, mPlayerHandler.getAdUrl());
                 break;
             default:
                 break;
