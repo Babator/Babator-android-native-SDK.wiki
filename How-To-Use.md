@@ -25,6 +25,10 @@ mBabatorViewHandler.setListener(new BabatorViewHandler.Listener() {
     public void onVideoSelected(BabatorViewHandler handler, BBVideoParams videoParams) {
 
     }
+    @Override
+    public void onVideoAutoPlayed(BabatorViewHandler handler, String videoUrl) {
+
+    }
 });
 
 ```
@@ -37,6 +41,10 @@ mBabatorViewHandler.initialize(YOUR_API_KEY);
 mBabatorViewHandler.setListener(new BabatorViewHandler.Listener() {
     @Override
     public void onVideoSelected(BabatorViewHandler handler, BBVideoParams videoParams) {
+
+    }
+    @Override
+    public void onVideoAutoPlayed(BabatorViewHandler handler, String videoUrl) {
 
     }
 });
