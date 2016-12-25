@@ -18,37 +18,16 @@ private BabatorViewHandler mBabatorViewHandler;
 Use your API_KEY<br />
 mPlayer passed to BabatorViewHandler can be a VideoView, SimpleExoPlayerView or a JWPlayerView object
 ```
-mBabatorViewHandler = new BabatorViewHandler(this, mPlayer, this.getClass(), initialUri);
+mBabatorViewHandler = new BabatorViewHandler(this, mPlayer, this.getClass(), initialUri, true);
 mBabatorViewHandler.initialize(YOUR_API_KEY);
-mBabatorViewHandler.setListener(new BabatorViewHandler.Listener() {
-    @Override
-    public void onVideoSelected(BabatorViewHandler handler, BBVideoParams videoParams) {
-
-    }
-    @Override
-    public void onVideoAutoPlayed(BabatorViewHandler handler, String videoUrl) {
-
-    }
-});
 
 ```
 If you're using MediaPlayer (android.media.MediaPlayer), BabatorViewHandler object should be instantiated this way, where:
 * mMediaPlayer is your instance of MediaPlayer
 * mSurfaceView is the view on which you want the recommendations layout to be displayed
 ```
-mBabatorViewHandler = new BabatorViewHandler(this, mMediaPlayer, mSurfaceView, this.getClass(), initialUri) ;
+mBabatorViewHandler = new BabatorViewHandler(this, mMediaPlayer, mSurfaceView, this.getClass(), initialUri, true);
 mBabatorViewHandler.initialize(YOUR_API_KEY);
-mBabatorViewHandler.setListener(new BabatorViewHandler.Listener() {
-    @Override
-    public void onVideoSelected(BabatorViewHandler handler, BBVideoParams videoParams) {
-
-    }
-    @Override
-    public void onVideoAutoPlayed(BabatorViewHandler handler, String videoUrl) {
-
-    }
-});
-
 ```
 
 ###Release BabatorViewHandler instance:
@@ -70,4 +49,4 @@ public void onBackPressed() {
     }
 ```
 
-[See Basic Demo](https://github.com/Babator/android-demo-app)
+[Next Step](https://github.com/Babator/Babator-android-native-SDK/wiki/SDK-Modes)
