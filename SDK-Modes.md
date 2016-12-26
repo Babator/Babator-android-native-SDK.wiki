@@ -34,5 +34,6 @@ Set this mode: simply pass false for the 'shouldHandleContent' constructor argum
 ```
 mBabatorViewHandler = new BabatorViewHandler(this, mPlayer, this.getClass(), initialUri, false);
 ```
+When in 'Recommendations mode', use the BBVideoParams object on the onVideoSelected & onVideoAutoPlayed callbacks to play the correct recommendation.
 
 [See Basic Demo](https://github.com/Babator/android-demo-app)
