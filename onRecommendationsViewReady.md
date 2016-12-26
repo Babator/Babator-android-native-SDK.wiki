@@ -18,7 +18,7 @@ mBabatorViewHandler.initialize(YOUR_API_KEY);
 
 
 #### Recommendations mode
-Register to the onRecommendationsViewReady callback
+Register to the onRecommendationsViewReady callback, and position the layout on your player view parent
 ```
 mBabatorViewHandler.setRecommendationsViewListener(new BabatorViewHandler.RecommendationsViewListener() {
                 @Override
