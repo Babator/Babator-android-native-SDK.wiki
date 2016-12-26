@@ -1,7 +1,6 @@
 <img src="http://www.babator.com/wp-content/uploads/2016/03/logo.png" alt="Babator Icon" />
 
 <a name="using-babtor-sdk" />
-Managing recommendations layout location
 =====
 
 ###Create BBTopRecommendationView class member:
