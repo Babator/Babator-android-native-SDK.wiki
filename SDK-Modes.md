@@ -8,6 +8,7 @@ Babator SDK playback modes
 
 'Automatic' mode: the SDK recommends next video/s and also playbacks a selected recommendation or auto-plays the next recommendation.<br />
 'Recommendations' mode: the SDK recommends next video/s but does not handle its playback. the application does that.<br />
+<br />
 *Note*: Currently, 'Recommendations' mode is only supported if you're using MediaPlayer (android.media.MediaPlayer).<br />
 #### Automatic mode is the default mode.
 
