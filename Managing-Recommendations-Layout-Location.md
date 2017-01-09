@@ -28,7 +28,7 @@ mBabatorViewHandler.setRecommendationsViewListener(new BabatorViewHandler.Recomm
             });
 ```
 To handle screen rotation
-Edit the appropriate <activity> element in your manifest file to include the android:configChanges attribute
+edit the appropriate <activity> element in your manifest file to include the android:configChanges attribute
 ```
 android:configChanges="orientation|screenSize|keyboardHidden"
 ```
