@@ -35,7 +35,13 @@ mListener = mBabatorViewHandler.getBabator();
             case STARTED:
                 mListener.onAdEventChanged(BBAdsHandler.AdEvent.started, mPlayerHandler.getAdUrl());
                 break;
-                case ALL_ADS_COMPLETED:
+            case CONTENT_RESUME_REQUESTED:
+                mPlayerHandler.restorePlayerContent(mContext);
+                break;
+            case CONTENT_PAUSE_REQUESTED:
+                mPlayerHandler.storeContentPosition();
+                break;
+            case ALL_ADS_COMPLETED:
                 if (mPlayerHandler != null) {
                     mPlayerHandler.dismissAdHandling();
                 }
@@ -46,10 +52,22 @@ mListener = mBabatorViewHandler.getBabator();
             case SKIPPED:
                 mListener.onAdEventChanged(BBAdsHandler.AdEvent.skipped, mPlayerHandler.getAdUrl());
                 break;
+            case RESUMED:
+                mListener.onAdEventChanged(BBAdsHandler.AdEvent.resumed, mPlayerHandler.getAdUrl());
+                break;
+            case PAUSED:
+                mListener.onAdEventChanged(BBAdsHandler.AdEvent.paused, mPlayerHandler.getAdUrl());
+                break;
             default:
                 break;
         }
     }
+```
+
+###Handle ads error events:
+```
+mListener.onAdEventChanged(BBAdsHandler.AdEvent.error, mPlayerHandler.getAdUrl());
+mPlayerHandler.restorePlayerContent(mContext);
 ```
 
 ###Playing next ad
