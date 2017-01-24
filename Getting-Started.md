@@ -21,13 +21,12 @@ In order to use this SDK, you need to obtain an API key from Babator.
 * Full screen & inline support
 * Ads. support
 * Device orientation support
-* Layout dismiss (android standard 'Back' button & Layout swipe left/write)
 
 ##Download
 Add the library as a dependency in your build.gradle file.
 ```
 dependencies {
-    compile 'com.babator.babatorui:babatorui:0.1.0.33'
+    compile 'com.babator.babatorui:babatorui:0.1.0.34'
 }
 ```
 ##Demo App
