@@ -28,7 +28,6 @@ mBabatorViewHandler.getBabator().setBabatorMonetizationPlayerListener(new Babato
                 ViewGroup parentInActivity = (ViewGroup) simpleExoPlayerView.getParent();
                 parentInActivity.removeView(simpleExoPlayerView);
                 mPlayer.release();
-                //simpleExoPlayerView = null;
                 mPlayer = null;
 
                 simpleExoPlayerView = player.getSimpleExoPlayerView();
