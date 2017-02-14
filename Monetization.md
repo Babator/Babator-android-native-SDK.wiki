@@ -15,7 +15,7 @@ compile 'com.google.android.exoplayer:exoplayer:r2.2.0'
 ```
 ### Imports
 ```
-import babatormonetizationplayer.BabatorPlayers.BabatorMonetizationPlayer;
+import com.babator.monetization.BabatorPlayers.BabatorMonetizationPlayer;
 ```
 
 ###Register to BabatorMonetizationPlayerListener:
