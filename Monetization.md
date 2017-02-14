@@ -11,7 +11,7 @@ Now sit back and relax. let us do the rest for you.
 ### Dependencies
 Since BabatorMonetizationPlayer is an Exoplayer object, you need to add that to your application dependencies.<br />
 ```
-compile 'com.google.android.exoplayer:exoplayer:r2.0.3'
+compile 'com.google.android.exoplayer:exoplayer:r2.2.0'
 ```
 ### Imports
 ```
