@@ -8,6 +8,10 @@ Babator monetization manages your content and monetization.
 When 'onBabatorMonetizationPlayerReady' callback is called, you need to disable your player, and place BabatorMonetizationPlayer on screen.
 Now sit back and relax. let us do the rest for you.
 
+### Dependencies
+Since BabatorMonetizationPlayer is an Exoplayer object, you need to add that to your application dependencies:
+compile 'com.google.android.exoplayer:exoplayer:r2.0.3'<br />
+
 ### Imports
 import babatormonetizationplayer.BabatorPlayers.BabatorMonetizationPlayer;<br />
 
