@@ -5,11 +5,11 @@ Using Babator SDK for monetization
 =====
 ##Overview
 Babator monetization manages your content and monetization.
-When 'onBabatorMonetizationPlayerReady' is called you need to disable yor player, and place Babator player on screen.
+When 'onBabatorMonetizationPlayerReady' callback is called, you need to disable your player, and place BabatorMonetizationPlayer on screen.
 Now sit back and relax. let us do the rest for you.
 
 ### Imports
-import babatormonetizationsdk.babator.com.babatormonetizationplayer.BabatorPlayers.BabatorMonetizationPlayer;<br />
+import babatormonetizationplayer.BabatorPlayers.BabatorMonetizationPlayer;<br />
 
 ###Register to BabatorMonetizationPlayerListener:
 ```
