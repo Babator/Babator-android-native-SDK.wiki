@@ -30,7 +30,7 @@ dependencies {
 }
 ```
 
-where X.X.X.X is the your preferred version. For the latest version, see the project's [Releases](https://github.com/Babator/Babator-android-native-SDK/releases)
+where X.X.X.X is the your preferred version. For more details, see the project on [Bintray](https://bintray.com/danshneider/maven/babatorui/view)
 
 
 ##Demo App
