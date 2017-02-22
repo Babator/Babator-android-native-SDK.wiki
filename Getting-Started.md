@@ -26,9 +26,13 @@ In order to use this SDK, you need to obtain an API key from Babator.
 Add the library as a dependency in your build.gradle file.
 ```
 dependencies {
-    compile 'com.babator.babatorui:babatorui:0.1.0.34'
+    compile 'com.babator.babatorui:babatorui:X.X.X.X’
 }
 ```
+
+where X.X.X.X is the your preferred version. For the latest version, see the project's [Releases](https://github.com/Babator/Babator-android-native-SDK/releases)
+
+
 ##Demo App
 The demo application 'Babator Android Demo App' demonstrates how to use the Babator SDK for Android.
 The demo code provides activities with a VideoView, SimpleExoPlayer, JWPlayer and android MediaPlayer.
