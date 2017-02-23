@@ -10,7 +10,6 @@ Now sit back and relax. let us do the rest for you.
 
 ### Dependencies
 Since BabatorMonetizationPlayer is an Exoplayer object, you need to add that to your application dependencies.<br />
-You also need to add a view to your layout xml file.
 ```
 compile 'com.google.android.exoplayer:exoplayer:r2.2.0'
 ```
@@ -25,7 +24,6 @@ import com.babator.monetization.BabatorPlayers.BabatorMonetizationPlayer;
             android:focusable="true"
             android:layout_width="match_parent"
             android:layout_height="match_parent"/>
-###Register to BabatorMonetizationPlayerListener:
 ```
 
 ###Exoplayer class members
@@ -34,7 +32,7 @@ private SimpleExoPlayerView simpleExoPlayerView;
 private SimpleExoPlayer mPlayer;
 ```
 
-### Babator callback
+###Register to BabatorMonetizationPlayerListener:
 ```
 mBabatorViewHandler.getBabator().setBabatorMonetizationPlayerListener(new Babator.BabatorMonetizationPlayerListener() {
     @Override
