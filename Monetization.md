@@ -1,7 +1,7 @@
 <img src="http://www.babator.com/wp-content/uploads/2016/03/logo.png" alt="Babator Icon" />
 
 <a name="using-babtor-sdk" />
-Using Babator SDK for monetization
+Using Babator monetization module
 =====
 ##Overview
 Babator monetization manages your content and monetization.
@@ -17,7 +17,7 @@ compile 'com.google.android.exoplayer:exoplayer:r2.2.0'
 ```
 import com.babator.monetization.BabatorPlayers.BabatorMonetizationPlayer;
 ```
-
+<!---
 ### Add an Exoplayer element to your layout
 ```
 <com.google.android.exoplayer2.ui.SimpleExoPlayerView android:id="@+id/player_view"
@@ -25,7 +25,7 @@ import com.babator.monetization.BabatorPlayers.BabatorMonetizationPlayer;
             android:layout_width="match_parent"
             android:layout_height="match_parent"/>
 ```
-
+-->
 ###Exoplayer class members
 ```
 private SimpleExoPlayerView simpleExoPlayerView;
