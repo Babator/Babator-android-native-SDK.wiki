@@ -30,31 +30,34 @@ import com.babator.monetization.BabatorPlayers.BabatorMonetizationPlayer;
 ```
 private SimpleExoPlayerView simpleExoPlayerView;
 private SimpleExoPlayer mPlayer;
+private BBIMAManager mAdManager;
+private BabatorMonetizationPlayer mBabatorMonetizationPlayer;
 ```
 
 ###Register to BabatorMonetizationPlayerListener:
 ```
 mBabatorViewHandler.getBabator().setBabatorMonetizationPlayerListener(new Babator.BabatorMonetizationPlayerListener() {
-    @Override
-    public void onBabatorMonetizationPlayerReady(BabatorMonetizationPlayer player) {
-        try {
-            if (player != null) {
-                ViewGroup parentInActivity = (ViewGroup) simpleExoPlayerView.getParent();
-                parentInActivity.removeView(simpleExoPlayerView);
-                mPlayer.release();
-                mPlayer = null;
+  @Override
+  public void onBabatorMonetizationPlayerReady(BabatorMonetizationPlayer player) {
+      try {
+          if (player != null) {
+              mPlayer.release();  //release current player
+              mPlayer = null; //and null it
 
-                simpleExoPlayerView = player.getSimpleExoPlayerView();
-                mPlayer = simpleExoPlayerView.getPlayer();
-                ViewGroup parentInBabator = (ViewGroup) simpleExoPlayerView.getParent();
-                parentInBabator.removeView(simpleExoPlayerView);
-                parentInActivity.addView(simpleExoPlayerView);
-            }
-        } catch (Exception e) {
-            e.printStackTrace();
-        }
+              mBabatorMonetizationPlayer = player;
+              ViewGroup parentInActivity = (ViewGroup) simpleExoPlayerView.getParent();    //get view parent of current player
+              parentInActivity.removeView(simpleExoPlayerView);   //remove current player view
 
-    }
-});
+              parentInActivity.addView( mBabatorMonetizationPlayer.getBBMonetizationView());
+
+              simpleExoPlayerView = mBabatorMonetizationPlayer.getSimpleExoPlayerView();
+              mPlayer = simpleExoPlayerView.getPlayer();
+          }
+      } catch (Exception e) {
+          e.printStackTrace();
+      }
+
+  }
+  });
 ```
 [See Basic Demo](https://github.com/Babator/android-demo-app)
