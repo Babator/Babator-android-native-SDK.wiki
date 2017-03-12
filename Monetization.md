@@ -7,6 +7,7 @@ Using Babator monetization module
 Babator monetization manages your content and monetization.
 When 'onBabatorMonetizationPlayerReady' callback is called, you need to disable your player, and place BabatorMonetizationPlayer on screen.
 Now sit back and relax. let us do the rest for you.
+(Note: This module is available as of SDK version 0.2.0.4)
 
 ### Dependencies
 Since BabatorMonetizationPlayer is an Exoplayer object, you need to add that to your application dependencies.<br />
