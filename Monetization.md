@@ -1,10 +1,8 @@
 <img src="http://www.babator.com/wp-content/uploads/2016/03/logo.png" alt="Babator Icon" />
 
-<a name="using-babtor-sdk" />
-Using Babator monetization module
-=====
+## Using Babator monetization module
 
-##Overview
+### Overview
 
 Babator monetization manages your content and monetization.
 When 'onBabatorMonetizationPlayerReady' callback is called, you need to disable your player, and place BabatorMonetizationPlayer on screen.
@@ -30,7 +28,7 @@ import com.babator.monetization.BabatorPlayers.BabatorMonetizationPlayer;
             android:layout_height="match_parent"/>
 ```
 -->
-###Exoplayer class members
+### Exoplayer class members
 ```
 private SimpleExoPlayerView simpleExoPlayerView;
 private SimpleExoPlayer mPlayer;
@@ -38,7 +36,7 @@ private BBIMAManager mAdManager;
 private BabatorMonetizationPlayer mBabatorMonetizationPlayer;
 ```
 
-###Register to BabatorMonetizationPlayerListener:
+### Register to BabatorMonetizationPlayerListener:
 ```
 mBabatorViewHandler.getBabator().setBabatorMonetizationPlayerListener(new Babator.BabatorMonetizationPlayerListener() {
   @Override
