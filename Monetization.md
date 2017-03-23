@@ -3,7 +3,9 @@
 <a name="using-babtor-sdk" />
 Using Babator monetization module
 =====
+
 ##Overview
+
 Babator monetization manages your content and monetization.
 When 'onBabatorMonetizationPlayerReady' callback is called, you need to disable your player, and place BabatorMonetizationPlayer on screen.
 Now sit back and relax. let us do the rest for you.<br />
