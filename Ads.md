@@ -1,9 +1,8 @@
 <img src="http://www.babator.com/wp-content/uploads/2016/03/logo.png" alt="Babator Icon" />
 
-<a name="using-babtor-sdk" />
-Using Babator SDK with Ads manager
-=====
-##Overview
+## Using Babator SDK with Ads manager
+
+### Overview
 Babator can incorporate with your ads manager.
 To do so, simply send your ads manager events to a BBAdsHandler object
 
@@ -16,15 +15,15 @@ import com.babator.babatorui.babatorcore.interfaces.OnBabatorAds;
 ```
 
 
-###Create BBAdsHandler listener:
+### Create BBAdsHandler listener:
 ```
 private BBAdsHandler mListener;
 ```
-###Set a BBAdsHandler listener:
+### Set a BBAdsHandler listener:
 ```
 mListener = mBabatorViewHandler.getBabator();
 ```
-###Notify Babator on ads events:
+### Notify Babator on ads events:
 ```
 @Override
     public void onAdEvent(AdEvent adEvent) {
@@ -65,13 +64,13 @@ mListener = mBabatorViewHandler.getBabator();
     }
 ```
 
-###Handle ads error events:
+### Handle ads error events:
 ```
 mListener.onAdEventChanged(BBAdsHandler.AdEvent.error, mPlayerHandler.getAdUrl());
 mPlayerHandler.restorePlayerContent(mContext);
 ```
 
-###Playing next ad
+### Playing next ad
 BabatorViewHandler object notifies you once a new content video is about to be played.
 If you want to play an ad...
 ```
