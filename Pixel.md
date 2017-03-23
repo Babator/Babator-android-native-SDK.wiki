@@ -5,7 +5,7 @@
 ### Overview
 
 Babator Pixel is a player that can be added to your native app, on any activity or fragment on which there’s no player. it manages your content and monetization.
-When 'onBabatorMonetizationPlayerReady' callback is called, you need to disable your player, and place BabatorMonetizationPlayer on screen.
+When 'onBabatorMonetizationPlayerReady' callback is called, all you need to is add the player’s view to a container.
 Now sit back and relax. let us do the rest for you.<br />
 
 (Note: This module is available as of SDK version 0.3.0.1)
