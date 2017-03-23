@@ -1,20 +1,24 @@
 <img src="http://www.babator.com/wp-content/uploads/2016/03/logo.png" alt="Babator Icon" />
 
-##Using Babator SDK
+Using Babator SDK
+======
 
-###Imports
+Imports
+-------
 ```
 import com.babator.babatorui.BabatorViewHandler;
 import com.babator.babatorui.babatorcore.BBVideoParams;
 import com.babator.babatorui.babatorcore.interfaces.OnBabatorAds;
 ```
 
-###Create BabatorViewHandler class members:
+Create BabatorViewHandler class members:
+-------
 ```
 private BabatorViewHandler mBabatorViewHandler;
 ```
 
-###Instantiate BabatorViewHandler object:
+Instantiate BabatorViewHandler object:
+-------
 Use your API_KEY<br />
 mPlayer passed to BabatorViewHandler can be a VideoView, SimpleExoPlayerView or a JWPlayerView object
 ```
@@ -30,7 +34,8 @@ mBabatorViewHandler = new BabatorViewHandler(this, mMediaPlayer, mSurfaceView, t
 mBabatorViewHandler.initialize(YOUR_API_KEY);
 ```
 
-###Release BabatorViewHandler instance:
+Release BabatorViewHandler instance:
+-------
 ```
 @Override
 public void onBackPressed() {
