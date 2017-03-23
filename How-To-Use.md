@@ -1,9 +1,8 @@
 <img src="http://www.babator.com/wp-content/uploads/2016/03/logo.png" alt="Babator Icon" />
 
-Using Babator SDK
-=====
+##Using Babator SDK
 
-Imports
+###Imports
 ```
 import com.babator.babatorui.BabatorViewHandler;
 import com.babator.babatorui.babatorcore.BBVideoParams;
