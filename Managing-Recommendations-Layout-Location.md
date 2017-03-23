@@ -1,13 +1,11 @@
 <img src="http://www.babator.com/wp-content/uploads/2016/03/logo.png" alt="Babator Icon" />
 
-<a name="using-babtor-sdk" />
-=====
 
-###Create BBTopRecommendationView class member:
+### Create BBTopRecommendationView class member:
 ```
 private BBTopRecommendationView mRecommendationsView;
 ```
-###Instantiating BabatorViewHandler object
+### Instantiating BabatorViewHandler object
 
 Pass null for the View argument
 ```
