@@ -8,4 +8,6 @@
 * [[SDK Modes]]
 * [[Managing Recommendations Layout Location]]
 * [[Ads]]
+* [[Monetization]]
+* [[Pixel]]
 * [Basic Demo](https://github.com/Babator/android-demo-app)
