@@ -3,7 +3,7 @@
 Using Babator SDK
 =====
 
-### Imports
+Imports
 ```
 import com.babator.babatorui.BabatorViewHandler;
 import com.babator.babatorui.babatorcore.BBVideoParams;
