@@ -5,13 +5,16 @@ Getting Started
 
 **Babator SDK** can be added to any project (big or small) in a matter of minutes (maybe even seconds if you're super speedy).
 
-##Overview
+Overview
+-------
 This SDK wraps Babator Cloud API. The SDK is provided as an Android Library project that can be included in your application with Gradle.
 
-##Prerequisites
+Prerequisites
+-------
 In order to use this SDK, you need to obtain an API key from Babator.
 
-##Features
+Features
+-------
 * Fully implemented interface to Babator REST api
 * VideoView support
 * ExoPlayer support
@@ -22,7 +25,8 @@ In order to use this SDK, you need to obtain an API key from Babator.
 * Ads. support
 * Device orientation support
 
-##Download
+Download
+-------
 Add the library as a dependency in your build.gradle file.
 ```
 dependencies {
@@ -33,7 +37,8 @@ dependencies {
 where X.X.X.X is the your preferred version. For more details, see the project on [Bintray](https://bintray.com/danshneider/maven/babatorui/view)
 
 
-##Demo App
+Demo App
+-------
 The demo application 'Babator Android Demo App' demonstrates how to use the Babator SDK for Android.
 The demo code provides activities with a VideoView, SimpleExoPlayer, JWPlayer and android MediaPlayer.
 Babator recommendations will play automatically once video content ends or displayed on top of the player while pausing current video.
