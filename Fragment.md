@@ -21,8 +21,8 @@ import com.babator.babatorui.babatorFragment.BabatorFragment;
 ```
 BabatorFragment newFragment = new BabatorFragment();
 Bundle bundle = new Bundle();
+bundle.putInt(BabatorFragment.KEY_LIST_SIZE, INTEGER_OF_LIST_SIZE);
 bundle.putString(BabatorFragment.KEY_API_KEY, YOUR_API_KEY);
-bundle.putString(BabatorFragment.KEY_INITIAL_URI, INITIAL_URI);
 newFragment.setArguments(bundle);
 android.support.v4.app.FragmentTransaction transaction = getSupportFragmentManager().beginTransaction();
 transaction.replace(R.id.flFragments, newFragment);
