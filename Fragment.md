@@ -17,15 +17,6 @@ Now sit back and relax. let us do the rest for you.<br />
 import com.babator.babatorui.babatorFragment.BabatorFragment;
 ```
 
-### Class members
-```
-private SimpleExoPlayerView simpleExoPlayerView;
-private SimpleExoPlayer mPlayer;
-private BabatorViewHandler mBabatorViewHandler = null;
-private BBIMAManager mAdManager;
-private BabatorMonetizationPlayer mBabatorMonetizationPlayer;
-```
-
 ### Register to BabatorMonetizationPlayerListener:
 ```
 BabatorFragment newFragment = new BabatorFragment();
