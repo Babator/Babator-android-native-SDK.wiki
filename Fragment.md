@@ -6,7 +6,7 @@
 
 Babator Fragment is an android Fragment holding an android RecyclerView with a list of Babator players.
 You can simply add this fragment to your native app, and instantly have a Video section.
-All you need to is add the player’s view to a container.
+All you need to do is commit BabatorFragment to a container.
 Now sit back and relax. let us do the rest for you.<br />
 
 (Note: This module is available as of SDK version 0.4.0.1)
@@ -17,7 +17,7 @@ Now sit back and relax. let us do the rest for you.<br />
 import com.babator.babatorui.babatorFragment.BabatorFragment;
 ```
 
-### Register to BabatorMonetizationPlayerListener:
+### Adding BabatorFragment:
 ```
 BabatorFragment newFragment = new BabatorFragment();
 Bundle bundle = new Bundle();
