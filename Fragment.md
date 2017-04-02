@@ -20,9 +20,6 @@ import com.babator.babatorui.babatorFragment.BabatorFragment;
 ### Adding BabatorFragment:
 ```
 BabatorFragment newFragment = BabatorFragment.newInstance(YOUR_API_KEY, INTEGER_OF_LIST_SIZE);
-android.support.v4.app.FragmentTransaction transaction = getSupportFragmentManager().beginTransaction();
-transaction.replace(R.id.flFragments, newFragment);
-transaction.commit();
-
+getSupportFragmentManager().beginTransaction().replace(R.id.flFragments, newFragment).commit();
 ```
 [See Basic Demo](https://github.com/Babator/android-demo-app)
