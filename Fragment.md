@@ -24,9 +24,22 @@ getSupportFragmentManager().beginTransaction().replace(R.id.flFragments, newFrag
 ```
 
 ### Adding App specific button and Intent:
-Each card in BabatorFragment has an App specific button. you can set its button drawable object and intent for its onClick action
+Each card in BabatorFragment has an App specific button. you can set its drawable object and intent object for its onClick action
 ```
 newFragment.setAppSpecificButton(new Intent(Intent.ACTION_VIEW).setData(Uri.parse("http://www.example.com")), getResources().getDrawable(R.drawable.ic_comment_black_48dp));
 ```
+
+### Set App specific button visibility:
+Each card within BabatorFragment has an app specific button. you can set this button visibility
+```
+newFragment.setAppSpecificButtonVisibility(false);
+```
+
+### Set ‘Share’ button visibility:
+Each card within BabatorFragment has a 'Share' button to share the video url. you can set this button visibility
+```
+newFragment.setShareButtonVisibility(false);
+```
+
 
 [See Basic Demo](https://github.com/Babator/android-demo-app)
