@@ -22,4 +22,11 @@ import com.babator.babatorui.babatorFragment.BabatorFragment;
 BabatorFragment newFragment = BabatorFragment.newInstance(YOUR_API_KEY, INTEGER_OF_LIST_SIZE);
 getSupportFragmentManager().beginTransaction().replace(R.id.flFragments, newFragment).commit();
 ```
+
+### Adding App specific button and Intent:
+Each card in BabatorFragment has an App specific button. you can set its button drawable object and intent for its onClick action
+```
+newFragment.setAppSpecificButton(new Intent(Intent.ACTION_VIEW).setData(Uri.parse("http://www.example.com")), getResources().getDrawable(R.drawable.ic_comment_black_48dp));
+```
+
 [See Basic Demo](https://github.com/Babator/android-demo-app)
