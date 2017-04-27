@@ -41,20 +41,37 @@ Each card within BabatorFragment has a 'Share' button to share the video url. yo
 newFragment.setShareButtonVisibility(false);
 ```
 
-### Set the RecyclerView header's text
+### Format RecyclerView text color and size
+Set RecyclerView header text value and color and size
+
+#### Set the RecyclerView header's text
 ```
 newFragment.setListHeaderText(value);
 ```
 
-### Set the RecyclerView header's text color
+#### Set the RecyclerView header's text color
 ```
 setListHeaderTextColor(value);
 ```
 
-### Set the RecyclerView header's text size
+#### Set the RecyclerView header's text size
 ```
 setListHeaderTextSize(value);
 ```
+
+### Format RecyclerView cards text color and size
+Each item within the list is a Card. you can set the cards title text color and color
+
+#### Set List card title text color
+```
+setCardTitleTextColor(value);
+```
+
+#### Set the List card title text size
+```
+setCardTitleTextSize(value);
+```
+
 
 
 [See Basic Demo](https://github.com/Babator/android-demo-app)
