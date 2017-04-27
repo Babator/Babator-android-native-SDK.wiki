@@ -41,8 +41,8 @@ Each card within BabatorFragment has a 'Share' button to share the video url. yo
 newFragment.setShareButtonVisibility(false);
 ```
 
-### Format RecyclerView text color and size
-Set RecyclerView header text value and color and size
+### Format RecyclerView
+Set RecyclerView header text value, color and size
 
 #### Set the RecyclerView header's text
 ```
@@ -59,8 +59,10 @@ setListHeaderTextColor(value);
 setListHeaderTextSize(value);
 ```
 
-### Format RecyclerView cards text color and size
-Each item within the list is a Card. you can set the cards title text color and color
+### Format RecyclerView cards
+Each item within the list is a Card. each card has a title and a description of the vide.
+You can set the cards title text color and text size.
+You can set the cards description text color and text size.
 
 #### Set List card title text color
 ```
