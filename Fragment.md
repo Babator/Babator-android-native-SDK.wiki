@@ -60,7 +60,7 @@ setListHeaderTextSize(value);
 ```
 
 ### Format RecyclerView cards
-Each item within the list is a Card. each card has a title and a description of the vide.
+Each item within the list is a Card. each card has a title and a description of the video.
 You can set the cards title text color and text size.
 You can set the cards description text color and text size.
 
@@ -73,6 +73,17 @@ setCardTitleTextColor(value);
 ```
 setCardTitleTextSize(value);
 ```
+
+#### Set List card description text color
+```
+setCardDescriptionTextColor(value);
+```
+
+#### Set the List description title text size
+```
+setCardDescriptionTextSize(value);
+```
+
 
 
 
