@@ -69,7 +69,7 @@ You can set the cards description text color and text size.
 setCardTitleTextColor(value);
 ```
 
-#### Set the List card title text size
+#### Set List card title text size
 ```
 setCardTitleTextSize(value);
 ```
@@ -79,7 +79,7 @@ setCardTitleTextSize(value);
 setCardDescriptionTextColor(value);
 ```
 
-#### Set the List description title text size
+#### Set the List description text size
 ```
 setCardDescriptionTextSize(value);
 ```
