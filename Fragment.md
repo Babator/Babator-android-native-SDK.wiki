@@ -51,12 +51,12 @@ newFragment.setListHeaderText(value);
 
 #### Set the RecyclerView header's text color
 ```
-setListHeaderTextColor(value);
+newFragment.setListHeaderTextColor(value);
 ```
 
 #### Set the RecyclerView header's text size
 ```
-setListHeaderTextSize(value);
+newFragment.setListHeaderTextSize(value);
 ```
 
 ### Format RecyclerView cards
@@ -66,25 +66,23 @@ You can set the cards description text color and text size.
 
 #### Set List card title text color
 ```
-setCardTitleTextColor(value);
+newFragment.setCardTitleTextColor(value);
 ```
 
 #### Set List card title text size
 ```
-setCardTitleTextSize(value);
+newFragment.setCardTitleTextSize(value);
 ```
 
 #### Set List card description text color
 ```
-setCardDescriptionTextColor(value);
+newFragment.setCardDescriptionTextColor(value);
 ```
 
 #### Set List card description text size
 ```
-setCardDescriptionTextSize(value);
+newFragment.setCardDescriptionTextSize(value);
 ```
-
-
 
 
 [See Basic Demo](https://github.com/Babator/android-demo-app)
