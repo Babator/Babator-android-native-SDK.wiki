@@ -19,7 +19,7 @@ import com.babator.babatorui.babatorFragment.BabatorTimeLineFragment;
 
 ### Adding BabatorTimeLineFragment:
 ```
-BabatorTimeLineFragment newFragment = BabatorTimeLineFragment.newInstance(mCustomer.mApiKey, DemoAppUtils.getPreferences_Integer(this, DemoAppUtils.KEY_NUM_OF_PLAYERS_FOR_TV, BabatorTimeLineFragment.DEFAULT_LIST_SIZE));
+BabatorTimeLineFragment newFragment = BabatorTimeLineFragment.newInstance(YOUR_API_KEY, NUM_OF_ITEMS);
         getSupportFragmentManager().beginTransaction().replace(R.id.flFragments, newFragment).commit();
 ```
 
