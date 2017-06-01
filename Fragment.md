@@ -42,21 +42,24 @@ newFragment.setShareButtonVisibility(false);
 ```
 
 ### Format RecyclerView
-Set RecyclerView header text value, color and size
+To set RecyclerView header text value, color and size, register a listener:
+```
+newFragment.setFragmentHeaderUIListener(new BabatorTimeLineFragment.FragmentHeaderUIListener() {
+            @Override
+            public String getListHeaderText() {
+                return "MY HEADER TEXT";
+            }
 
-#### Set the RecyclerView header's text
-```
-newFragment.setListHeaderText(value);
-```
+            @Override
+            public int getListHeaderTextColor() {
+                return Color.BLUE;
+            }
 
-#### Set the RecyclerView header's text color
-```
-newFragment.setListHeaderTextColor(value);
-```
-
-#### Set the RecyclerView header's text size
-```
-newFragment.setListHeaderTextSize(value);
+            @Override
+            public float getListHeaderTextSize() {
+                return 12;
+            }
+        });
 ```
 
 ### Format RecyclerView cards
