@@ -42,7 +42,7 @@ newFragment.setShareButtonVisibility(false);
 ```
 
 ### Format RecyclerView
-To set RecyclerView header text value, color and size, register a listener:
+To set RecyclerView header UI (Text value, color and size) register a listener:
 ```
 newFragment.setFragmentHeaderUIListener(new BabatorTimeLineFragment.FragmentHeaderUIListener() {
             @Override
@@ -66,25 +66,40 @@ newFragment.setFragmentHeaderUIListener(new BabatorTimeLineFragment.FragmentHead
 Each item within the list is a Card. each card has a title and a description of the video.
 You can set the cards title text color and text size.
 You can set the cards description text color and text size.
+To set RecyclerView card UI register a listener:
 
-#### Set List card title text color
 ```
-newFragment.setCardTitleTextColor(value);
-```
+newFragment.setFragmentCardUIListener(new BabatorTimeLineFragment.FragmentCardUIListener() {
+            @Override
+            public int getCardTitleTextColor() {
+                return Color.YELLOW;
+            }
 
-#### Set List card title text size
-```
-newFragment.setCardTitleTextSize(value);
-```
+            @Override
+            public int getCardTitleTextSize() {
+                return 30;
+            }
 
-#### Set List card description text color
-```
-newFragment.setCardDescriptionTextColor(value);
-```
+            @Override
+            public int getCardDescriptionTextColor() {
+                return Color.BLACK;
+            }
 
-#### Set List card description text size
-```
-newFragment.setCardDescriptionTextSize(value);
+            @Override
+            public int getCardDescriptionTextSize() {
+                return 12;
+            }
+
+            @Override
+            public boolean getShareButtonVisibility() {
+                return true;
+            }
+
+            @Override
+            public boolean getAppSpecificButtonVisibility() {
+                return true;
+            }
+        });
 ```
 
 #### Set video controls counter type
