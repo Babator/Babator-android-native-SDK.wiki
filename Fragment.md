@@ -23,13 +23,7 @@ BabatorTimeLineFragment newFragment = BabatorTimeLineFragment.newInstance(YOUR_A
         getSupportFragmentManager().beginTransaction().replace(R.id.flFragments, newFragment).commit();
 ```
 
-### Adding App specific button and Intent:
-Each card in BabatorTimeLineFragment has an App specific button. you can set its drawable object and intent object for its onClick action
-```
-newFragment.setAppSpecificButton(new Intent(Intent.ACTION_VIEW).setData(Uri.parse("http://www.example.com")), getResources().getDrawable(R.drawable.ic_comment_black_48dp));
-```
-
-### Format RecyclerView
+### Format RecyclerView header
 To set RecyclerView header UI (Text value, color and size) register a listener:
 ```
 newFragment.setFragmentHeaderUIListener(new BabatorTimeLineFragment.FragmentHeaderUIListener() {
