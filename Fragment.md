@@ -84,5 +84,12 @@ newFragment.setCardDescriptionTextColor(value);
 newFragment.setCardDescriptionTextSize(value);
 ```
 
+#### Set video controls counter type
+VIDEO_TIME_LEFT: counter of the video controls can count down the time left for the video.
+VIDEO_TOTAL_TIME: counter of the video controls will display the total length of the video.
+```
+setVideoControlsCounterType(BabatorTimeLineFragment.VideoControlsCounterType);
+```
+
 
 [See Basic Demo](https://github.com/Babator/android-demo-app)
