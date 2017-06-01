@@ -29,18 +29,6 @@ Each card in BabatorTimeLineFragment has an App specific button. you can set its
 newFragment.setAppSpecificButton(new Intent(Intent.ACTION_VIEW).setData(Uri.parse("http://www.example.com")), getResources().getDrawable(R.drawable.ic_comment_black_48dp));
 ```
 
-### Set App specific button visibility:
-Each card within BabatorTimeLineFragment has an app specific button. you can set this button visibility
-```
-newFragment.setAppSpecificButtonVisibility(false);
-```
-
-### Set ‘Share’ button visibility:
-Each card within BabatorTimeLineFragment has a 'Share' button to share the video url. you can set this button visibility
-```
-newFragment.setShareButtonVisibility(false);
-```
-
 ### Format RecyclerView
 To set RecyclerView header UI (Text value, color and size) register a listener:
 ```
@@ -64,8 +52,9 @@ newFragment.setFragmentHeaderUIListener(new BabatorTimeLineFragment.FragmentHead
 
 ### Format RecyclerView cards
 Each item within the list is a Card. each card has a title and a description of the video.
-You can set the cards title text color and text size.
-You can set the cards description text color and text size.
+You can set text color and text size for cards title and description.
+You can also set the ‘Share’ button and the App specific buttons visibility.
+For the Ap specific button, you can set its Intent & also its Drawable.
 To set RecyclerView card UI register a listener:
 
 ```
@@ -98,6 +87,16 @@ newFragment.setFragmentCardUIListener(new BabatorTimeLineFragment.FragmentCardUI
             @Override
             public boolean getAppSpecificButtonVisibility() {
                 return true;
+            }
+
+            @Override
+            public Intent getAppSpecificButtonIntent() {
+                return new Intent(Intent.ACTION_VIEW).setData(Uri.parse("http://www.babator.com"));
+            }
+
+            @Override
+            public Drawable getAppSpecificButtonDrawable() {
+                return getResources().getDrawable(R.drawable.ic_comment_black_48dp);
             }
         });
 ```
