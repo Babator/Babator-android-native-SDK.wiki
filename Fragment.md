@@ -6,7 +6,7 @@
 
 Babator Fragment is an android Fragment holding an android RecyclerView with a list of Babator players.
 You can simply add this fragment to your native app, and instantly have a Video section.
-All you need to do is commit BabatorFragment to a container.
+All you need to do is commit BabatorTimeLineFragment to a container.
 Now sit back and relax. let us do the rest for you.<br />
 
 (Note: This module is available as of SDK version 0.4.0.1)
@@ -14,29 +14,29 @@ Now sit back and relax. let us do the rest for you.<br />
 
 ### Imports
 ```
-import com.babator.babatorui.babatorFragment.BabatorFragment;
+import com.babator.babatorui.babatorFragment.BabatorTimeLineFragment;
 ```
 
-### Adding BabatorFragment:
+### Adding BabatorTimeLineFragment:
 ```
-BabatorFragment newFragment = BabatorFragment.newInstance(YOUR_API_KEY, INTEGER_OF_LIST_SIZE);
-getSupportFragmentManager().beginTransaction().replace(R.id.flFragments, newFragment).commit();
+BabatorTimeLineFragment newFragment = BabatorTimeLineFragment.newInstance(mCustomer.mApiKey, DemoAppUtils.getPreferences_Integer(this, DemoAppUtils.KEY_NUM_OF_PLAYERS_FOR_TV, BabatorTimeLineFragment.DEFAULT_LIST_SIZE));
+        getSupportFragmentManager().beginTransaction().replace(R.id.flFragments, newFragment).commit();
 ```
 
 ### Adding App specific button and Intent:
-Each card in BabatorFragment has an App specific button. you can set its drawable object and intent object for its onClick action
+Each card in BabatorTimeLineFragment has an App specific button. you can set its drawable object and intent object for its onClick action
 ```
 newFragment.setAppSpecificButton(new Intent(Intent.ACTION_VIEW).setData(Uri.parse("http://www.example.com")), getResources().getDrawable(R.drawable.ic_comment_black_48dp));
 ```
 
 ### Set App specific button visibility:
-Each card within BabatorFragment has an app specific button. you can set this button visibility
+Each card within BabatorTimeLineFragment has an app specific button. you can set this button visibility
 ```
 newFragment.setAppSpecificButtonVisibility(false);
 ```
 
 ### Set ‘Share’ button visibility:
-Each card within BabatorFragment has a 'Share' button to share the video url. you can set this button visibility
+Each card within BabatorTimeLineFragment has a 'Share' button to share the video url. you can set this button visibility
 ```
 newFragment.setShareButtonVisibility(false);
 ```
