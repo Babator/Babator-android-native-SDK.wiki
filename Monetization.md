@@ -17,7 +17,13 @@ compile 'com.google.android.exoplayer:exoplayer:r2.2.0'
 ```
 ### Imports
 ```
-import com.babator.monetization.BabatorPlayers.BabatorMonetizationPlayer;
+import com.babator.babatorui.BabatorViewHandler;
+import com.babator.babatorui.babatorcore.BBRecommendation;
+import com.babator.babatorui.babatorcore.BBVideoParams;
+import com.babator.babatorui.babatorcore.Babator;
+import com.babator.babatorui.babatorcore.interfaces.BBVideoMetaData;
+import com.babator.babatorui.monetization.BabatorPlayers.BabatorMonetizationPlayer;
+import com.babator.babatorui.monetization.IMA.BBIMAManager;
 ```
 <!---
 ### Add an Exoplayer element to your layout
@@ -32,34 +38,54 @@ import com.babator.monetization.BabatorPlayers.BabatorMonetizationPlayer;
 ```
 private SimpleExoPlayerView simpleExoPlayerView;
 private SimpleExoPlayer mPlayer;
-private BBIMAManager mAdManager;
-private BabatorMonetizationPlayer mBabatorMonetizationPlayer;
 ```
 
 ### Register to BabatorMonetizationPlayerListener:
 ```
 mBabatorViewHandler.getBabator().setBabatorMonetizationPlayerListener(new Babator.BabatorMonetizationPlayerListener() {
   @Override
-  public void onBabatorMonetizationPlayerReady(BabatorMonetizationPlayer player) {
-      try {
-          if (player != null) {
-              mPlayer.release();  //release current player
-              mPlayer = null; //and null it
+                    public void onBabatorMonetizationPlayerReady(BabatorMonetizationPlayer player) {
+                        try {
+                            if (player != null) {
+                                mPlayer.release();  //release current player
+                                mPlayer = null; //and null it
 
-              mBabatorMonetizationPlayer = player;
-              ViewGroup parentInActivity = (ViewGroup) simpleExoPlayerView.getParent();    //get view parent of current player
-              parentInActivity.removeView(simpleExoPlayerView);   //remove current player view
+                                mBabatorMonetizationPlayer = player;
+                                ViewGroup parentInActivity = (ViewGroup) simpleExoPlayerView.getParent();    //get view parent of current player
+                                parentInActivity.removeView(simpleExoPlayerView);   //remove current player view
 
-              parentInActivity.addView( mBabatorMonetizationPlayer.getBBMonetizationView());
+                                parentInActivity.addView( mBabatorMonetizationPlayer.getBBMonetizationView());
 
-              simpleExoPlayerView = mBabatorMonetizationPlayer.getSimpleExoPlayerView();
-              mPlayer = simpleExoPlayerView.getPlayer();
-          }
-      } catch (Exception e) {
-          e.printStackTrace();
-      }
+                                simpleExoPlayerView = mBabatorMonetizationPlayer.getSimpleExoPlayerView();
+                                mPlayer = simpleExoPlayerView.getPlayer();
 
-  }
+                                Toast.makeText(mContext, "Babator Monetization is in the house :-)", Toast.LENGTH_LONG).show();
+                            }
+                        } catch (Exception e) {
+                            e.printStackTrace();
+                        }
+
+                    }
+
+                    @Override
+                    public void onPlayerPaused(long position) {
+
+                    }
+
+                    @Override
+                    public void onPlayerPlayed() {
+
+                    }
+
+                    @Override
+                    public void onPlayerSeeked(long position) {
+
+                    }
+
+                    @Override
+                    public void onRecommendationsFetched(BBRecommendation recommendations) {
+
+                    }
   });
 ```
 [See Basic Demo](https://github.com/Babator/android-demo-app)
