@@ -9,7 +9,7 @@ You can simply add this fragment to your native app, and instantly have a Video 
 All you need to do is commit BabatorTimeLineFragment to a container.
 Now sit back and relax. let us do the rest for you.<br />
 
-(Note: This module is available as of SDK version 0.4.0.1)
+(Note: This module will be available as of SDK version 0.5.0.0)
 
 
 ### Imports
