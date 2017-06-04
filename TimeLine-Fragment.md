@@ -1,6 +1,6 @@
 <img src="http://www.babator.com/wp-content/uploads/2016/03/logo.png" alt="Babator Icon" />
 
-## Using Babator Fragment
+## Using Babator TimeLine Fragment
 
 ### Overview
 
@@ -99,7 +99,12 @@ newFragment.setFragmentCardUIListener(new BabatorTimeLineFragment.FragmentCardUI
 VIDEO_TIME_LEFT: counter of the video controls can count down the time left for the video.
 VIDEO_TOTAL_TIME: counter of the video controls will display the total length of the video.
 ```
-setVideoControlsCounterType(BabatorTimeLineFragment.VideoControlsCounterType);
+newFragment.setVideoControlsLayoutListener(new BabatorTimeLineFragment.VideoControlsLayoutListener() {
+            @Override
+            public BabatorTimeLineFragment.VideoControlsCounterType getVideoControlsCounterType() {
+                return BabatorTimeLineFragment.VideoControlsCounterType.VIDEO_TIME_LEFT;
+            }
+        });
 ```
 
 
